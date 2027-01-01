@@ -1,0 +1,10 @@
+fault,detector,n_runs,n_detected,detection_rate,median_delay_if_detected,median_delay_misses_as_inf,runs_alarm_on_at_onset
+Coolant flow loss,Isolation Forest,10,0,0.0,,inf,0
+Coolant flow loss,Mahalanobis,10,10,1.0,4.42,4.42,0
+Coolant flow loss,Rule-based,10,10,1.0,5.25,5.25,0
+Small coolant leak,Isolation Forest,10,0,0.0,,inf,0
+Small coolant leak,Mahalanobis,10,10,1.0,5.75,5.75,0
+Small coolant leak,Rule-based,10,10,1.0,12.25,12.25,0
+T_hot sensor drift,Isolation Forest,10,0,0.0,,inf,0
+T_hot sensor drift,Mahalanobis,10,10,1.0,11.0,11.0,0
+T_hot sensor drift,Rule-based,10,0,0.0,,inf,0

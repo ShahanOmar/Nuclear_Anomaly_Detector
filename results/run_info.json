@@ -1,0 +1,43 @@
+{
+  "train_seeds": [
+    0,
+    1,
+    2
+  ],
+  "val_seeds": [
+    10,
+    11
+  ],
+  "test_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "target_far": 0.002,
+  "persistence": 3,
+  "feature_window": 30,
+  "warmup_min": 5.0,
+  "recovery_min": 5.0,
+  "thresholds": {
+    "Rule-based": 5.284219787345132,
+    "Isolation Forest": 0.721413330477785,
+    "Mahalanobis": 32.53540004669938
+  },
+  "validation_far_achieved": {
+    "Rule-based": 0.0018425460636515912,
+    "Isolation Forest": 0.0019262981574539363,
+    "Mahalanobis": 0.0017587939698492463
+  },
+  "python": "3.13.5",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "scikit-learn": "1.10.0",
+  "matplotlib": "3.11.2"
+}
